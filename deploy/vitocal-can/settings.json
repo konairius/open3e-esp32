@@ -1,0 +1,20 @@
+{
+  "mqtt": {
+    "enabled": true,
+    "port": 1883,
+    "user": "vitocal-can",
+    "baseTopic": "open3e",
+    "format": "onebase_{didNumber:04d}_{didName}",
+    "cmndTopic": "open3e/cmnd",
+    "haDiscovery": false,
+    "haPrefix": "homeassistant"
+  },
+  "system": {
+    "writeEnabled": true,
+    "rawWriteEnabled": false,
+    "em380Enabled": true,
+    "collectEnabled": false,
+    "rawCanIds": "",
+    "tz": "CET-1CEST,M3.5.0,M10.5.0/3"
+  }
+}
